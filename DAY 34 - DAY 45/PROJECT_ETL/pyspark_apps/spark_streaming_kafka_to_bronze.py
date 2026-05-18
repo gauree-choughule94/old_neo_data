@@ -16,10 +16,11 @@ def main(kafka_bootstrap_servers, topics_str, bronze_path):
 
     spark = SparkSession.builder \
         .appName("KafkaToBronzeStreaming") \
-        .config("spark.jars.packages", "org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.0") \
         .getOrCreate()
-
+        # .config("spark.jars.packages", "org.apache.spark:spark-sql-kafka-0-10_2.12:3.5.0") \
+        
     spark.sparkContext.setLogLevel("WARN")
+    # print("********", spark.sparkContext.getConf().getAll())
 
     df_kafka = spark.readStream \
         .format("kafka") \
@@ -41,8 +42,11 @@ def main(kafka_bootstrap_servers, topics_str, bronze_path):
         .option("path", bronze_path) \
         .option("checkpointLocation", f"{bronze_path}/_checkpoints") \
         .partitionBy("event_type", "year", "month", "day") \
-        .trigger(processingTime='1 minute') \
+        .trigger(once=True) \
         .start()
+    # .trigger(processingTime='1 minute') \ 
+    # trigger(once=True) => read all available data from Kafka at the time of job start then exit gracefully
+                               
 
     query.awaitTermination()
 

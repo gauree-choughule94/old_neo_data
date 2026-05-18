@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+celery[redis]
+email-validator
+sqlalchemy
+pymysql
+cryptography
+# mysql-connector-python

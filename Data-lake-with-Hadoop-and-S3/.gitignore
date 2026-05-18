@@ -1,0 +1,16 @@
+bitcoin-hadoop-pipeline/.venv
+bitcoin-hadoop-pipeline/logs
+bitcoin-hadoop-pipeline/src/bitcoin_pipeline.egg-info
+bitcoin-hadoop-pipeline/src/utils/config.yaml
+bitcoin-hadoop-pipeline/.env
+bitcoin-hadoop-pipeline/*.json
+bitcoin-hadoop-pipeline/*.log
+bitcoin-hadoop-pipeline/sample_block.txt
+bitcoin-hadoop-pipeline/test.py
+read_content.py
+read_dir.py
+bitcoin-hadoop-pipeline/.idea
+bitcoin-hadoop-pipeline/.git
+create_structure.py
+.idea
+bitcoin-hadoop-pipeline/bitcoin_pipeline_log.txt

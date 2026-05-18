@@ -1,0 +1,26 @@
+1. Introduce yourself
+2. explain Project
+3. What is MVT architecture
+4. QuerySet
+5. ORM
+6. have you used forms? 
+7. Types of authentication
+8. What is Airflow , how you used it
+9. SQL vs No-SQL
+10. diff between sql and mongodb.(which is good?)
+11. What is deepcopy and shallow copy?
+12. ACID principles. (if we want to insert data in 10 tables but query gets failed ater adding data in first 4 tables then what we will do?)
+13. How JWT token works.
+14. What is middleware? 
+15. which is faster? normal sql or orm?
+16. diff between class based views and function based views.
+17. When to use SQL and no SQL
+18. what is decorator? how it works?
+19. diff between django and flask
+20. how to control rate limiting?
+21. if expiry time of token is 8 hours and i have logged out before it, will new token generated or not? how it works? [told to- read blacklisting concept]
+22. when queryset will get executed? (when we define it or when we write for loop-to get records)
+23. what is MVC architecture.
+24. have you worked on frontend?
+25. what is stateless?
+26. which is django's default authentication.

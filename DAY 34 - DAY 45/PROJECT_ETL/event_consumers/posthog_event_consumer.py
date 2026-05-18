@@ -12,7 +12,7 @@ consumer = KafkaConsumer(
     value_deserializer=lambda x: json.loads(x.decode('utf-8')) if x else {},
 )
 
-POSTHOG_API_KEY = 'phc_HqW5rE3RsehAk7gGYV12V4dZKlmcFwAHpdAsJI5flmW'
+POSTHOG_API_KEY = 'phc_HqW5rE3RsehAk7gGYV12V4dZKlmcFwAHpdAsJI5		flmW'
 POSTHOG_INSTANCE_URL = 'https://us.i.posthog.com'
 
 def send_to_posthog_capture(event_data):

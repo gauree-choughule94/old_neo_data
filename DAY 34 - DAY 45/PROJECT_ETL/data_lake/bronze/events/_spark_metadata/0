@@ -1,0 +1,4 @@
+v1
+{"path":"file:///opt/data_lake/bronze/events/event_type=new_product_added/year=2025/month=6/day=17/part-00000-b66a3fcc-fd7a-42bf-b6be-d4fbeed83b34.c000.snappy.parquet","size":1126,"isDir":false,"modificationTime":1750222366298,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///opt/data_lake/bronze/events/event_type=new_customer/year=2025/month=6/day=17/part-00001-6bc22118-40e5-4c26-a440-2e54894bb62d.c000.snappy.parquet","size":1162,"isDir":false,"modificationTime":1750222366290,"blockReplication":1,"blockSize":33554432,"action":"add"}
+{"path":"file:///opt/data_lake/bronze/events/event_type=order_summary_generated/year=2025/month=6/day=17/part-00002-26f7cc74-d8bb-45cf-8912-9717980e2102.c000.snappy.parquet","size":1161,"isDir":false,"modificationTime":1750222366290,"blockReplication":1,"blockSize":33554432,"action":"add"}
